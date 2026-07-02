@@ -1,0 +1,15 @@
+# Virtual environment
+myenv/
+venv/
+
+# Dataset
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Model files (optional, if you don't want to commit trained models)
+# *.joblib
+# *.pth
+# *.pt
